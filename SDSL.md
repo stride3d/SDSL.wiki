@@ -1,8 +1,6 @@
-# SDSL 
-
+# SDSL
 
 What SDSL is in general.
-
 
 ## Related
 
