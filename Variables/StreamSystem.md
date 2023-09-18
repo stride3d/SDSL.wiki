@@ -1,8 +1,6 @@
 # Input/Output
 
-
 SDSL proposes a stream system for input/output of values in shaders.
-
 
 ## Binding
 
@@ -29,7 +27,6 @@ Since SDSL follows the SPIR-V specification, it will automatically translate SPI
 SDSL provides a virtual variable scope for shader stages. By declaring one value with the scope `stream` you can possibly declare this variable for both vertex shader output and fragment shader input. The compiler will generate both in and out depending the use of this variable.
 
 In SDSL, using a stream variable is as simple as calling a virtual global value called `streams`.
-
 
 As an example :
 
