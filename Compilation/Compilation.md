@@ -26,7 +26,15 @@ As opposed to the previous shader system, those AST are not supposed to be opera
 
 ### Semantic analysis
 
-Semantic analysis is not implemented yet.
+Some semantic analysis passes include : 
+* Type checking
+* Scope resolution
+* Declaration rules
+* Flow control checks
+* Unique ID checks
+* Control flow analysis
+
+The control flow analysis generates a control flow graph (CFG) that will help heavily in generating the SPIR-V assembly.
 
 ## SPIR-V Assembler
 
